@@ -4155,6 +4155,80 @@ body.light-theme h6 {
 }
 
 
+
+
+/* Compact Research Cards */
+
+.research .publication-card {
+    display: grid;
+    grid-template-columns: 40px minmax(0, 1fr);
+    align-items: start;
+    gap: 14px;
+
+    height: auto;
+    min-height: 0;
+    padding: 18px 20px;
+    margin-bottom: 12px;
+}
+
+.research .publication-number {
+    width: 40px;
+    min-width: 40px;
+    height: 40px;
+    margin: 0;
+}
+
+.research .publication-content {
+    height: auto;
+    min-height: 0;
+    margin: 0;
+}
+
+.research .publication-content h3 {
+    font-size: 17px;
+    line-height: 1.5;
+    margin: 6px 0;
+}
+
+.research .publication-tag {
+    margin: 0;
+}
+
+.research .publication-meta {
+    margin: 4px 0 8px;
+}
+
+.research .publication-link {
+    margin: 0;
+}
+
+.research .scholar-profile-card {
+    height: auto;
+    min-height: 0;
+    padding: 18px 20px;
+    margin-top: 18px;
+    margin-bottom: 0;
+}
+
+@media (max-width: 600px) {
+    .research .publication-card {
+        grid-template-columns: 34px minmax(0, 1fr);
+        padding: 14px;
+        gap: 10px;
+    }
+
+    .research .publication-number {
+        width: 34px;
+        min-width: 34px;
+        height: 34px;
+    }
+
+    .research .publication-content h3 {
+        font-size: 15px;
+    }
+}
+
+
 .publication-card:hover {
 
     transform:
