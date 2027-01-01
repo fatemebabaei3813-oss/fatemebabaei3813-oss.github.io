@@ -4525,3 +4525,69 @@ html[dir="rtl"] .publication-card {
     }
 
 }
+
+
+
+
+/* Research - Compact Publication Cards */
+
+.research .publication-card {
+    display: grid;
+    grid-template-columns: 45px minmax(0, 1fr);
+    align-items: start;
+    gap: 18px;
+
+    padding: 20px 24px;
+    margin-bottom: 16px;
+}
+
+.research .publication-number {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 45px;
+    height: 45px;
+    margin: 0;
+}
+
+.research .publication-content {
+    min-width: 0;
+}
+
+.research .publication-content h3 {
+    font-size: 17px;
+    line-height: 1.6;
+    margin: 8px 0;
+}
+
+.research .publication-tag {
+    margin-bottom: 2px;
+}
+
+.research .publication-meta {
+    margin: 4px 0 10px;
+    font-size: 13px;
+}
+
+.research .publication-link {
+    font-size: 13px;
+}
+
+@media (max-width: 600px) {
+    .research .publication-card {
+        grid-template-columns: 34px minmax(0, 1fr);
+        gap: 10px;
+        padding: 14px;
+    }
+
+    .research .publication-number {
+        width: 34px;
+        height: 34px;
+        font-size: 14px;
+    }
+
+    .research .publication-content h3 {
+        font-size: 15px;
+    }
+}
