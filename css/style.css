@@ -4665,3 +4665,40 @@ html[dir="rtl"] .publication-card {
         font-size: 15px;
     }
 }
+
+
+/* Research — colors only */
+.research .publication-card,
+.research .scholar-profile-card {
+    background: linear-gradient(135deg, #20243a, #182438);
+    border-color: #414a68;
+}
+
+.research .publication-content h3,
+.research .scholar-content h3 {
+    color: #f1edff;
+}
+
+.research .research-intro,
+.research .publication-meta,
+.research .scholar-content p {
+    color: #bdc6d8;
+}
+
+.research .publication-number,
+.research .publication-tag {
+    background: #373653;
+    color: #d4c8ff;
+}
+
+.research .publication-link,
+.research .scholar-label,
+.research .scholar-button {
+    color: #a8d2ff;
+}
+
+.research .scholar-icon,
+.research .scholar-button {
+    background: #293e5c;
+    color: #a8d2ff;
+}
